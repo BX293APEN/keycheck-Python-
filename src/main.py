@@ -1,5 +1,4 @@
 from pynput import keyboard
-from time import sleep
 import subprocess, pyautogui, json, os
 
 class KeyLogger(keyboard.Listener):
